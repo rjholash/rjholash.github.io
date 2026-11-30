@@ -7,7 +7,7 @@ importance: 1
 category: digital-health
 ---
 
-ACTIVATION began as a research program co-developed and co-led by Dr. John Holash and Dr. Joe Kenal to investigate how mobile-health and wearable technologies can objectively monitor physical activity, recovery trajectories, and health outcomes in both clinical and healthy populations. The program has since grown into ACTIVATION Health, a secure digital-health research platform and translational initiative.
+ACTIVATION began as a research program co-developed and co-led by Dr. John Holash and Dr. Joe Kendal to investigate how mobile-health and wearable technologies can objectively monitor physical activity, recovery trajectories, and health outcomes in both clinical and healthy populations. The program has since grown into ACTIVATION Health, a secure digital-health research platform and translational initiative.
 
 ## Project Overview
 

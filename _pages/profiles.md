@@ -36,7 +36,7 @@ At the Digital Athlete Lab, we study muscle function, exercise physiology, and d
     <div class="card">
       <div class="card-body">
         <h5 class="card-title">Alyssa Federico</h5>
-        <h6 class="card-subtitle mb-2 text-muted">MSc Student, Dr. Joe Kenal's Lab</h6>
+        <h6 class="card-subtitle mb-2 text-muted">MSc Student, Dr. Joe Kendal's Lab</h6>
         <p class="card-text">Passed her candidacy exam for her master's project, "Assessing surgical recovery in sarcoma using the Patient-Reported Outcome Measure Information System (PROMIS) and mobility metrics: a prospective cohort study."</p>
       </div>
     </div>
@@ -62,7 +62,7 @@ At the Digital Athlete Lab, we study muscle function, exercise physiology, and d
         <h5 class="card-title">Alex Iwasyk</h5>
         <h6 class="card-subtitle mb-2 text-muted">MSc, defended May 13, 2026</h6>
         <h6 class="card-subtitle mb-2 text-muted">Faculty of Medicine</h6>
-        <p class="card-text">Completed graduate work on ACTIVATION: MSK Oncology, Mobility and Patient Reported Outcomes.</p>
+        <p class="card-text">Thesis: "Characterizing Longitudinal Free-Living Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: A Prospective Pilot Study." Oral presentation at ECSS 2026 (Lausanne) and 1st Place, Early Stage Investigator category, at the 2026 Musculoskeletal Tumor Society meeting (Miami).</p>
       </div>
     </div>
   </div>
@@ -94,7 +94,7 @@ At the Digital Athlete Lab, we study muscle function, exercise physiology, and d
   <div class="col-md-4">
     <div class="card">
       <div class="card-body">
-        <h5 class="card-title">Timi Ajayai</h5>
+        <h5 class="card-title">Timi Ajayi</h5>
         <h6 class="card-subtitle mb-2 text-muted">MSc (2023-2024)</h6>
         <h6 class="card-subtitle mb-2 text-muted">Dr. MacInnis's Lab</h6>
         <p class="card-text">Applying detrended fluctuation analysis to heart rate data during constant intensity exercise.</p>
@@ -199,7 +199,7 @@ The Digital Athlete Lab provides cutting-edge research opportunities for talente
   <div class="col-md-6">
     <div class="card">
       <div class="card-body">
-        <h5 class="card-title">Latif Oerkhil</h5>
+        <h5 class="card-title">Latif Omerkhil</h5>
         <p class="card-text"><strong>Summer Student Internship, 2024</strong></p>
         <p class="card-text">Examining active force and sarcomeric protein content in gracilis muscle of children with cerebral palsy, contributing to our understanding of muscle adaptations in this population.</p>
       </div>

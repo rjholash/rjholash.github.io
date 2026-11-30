@@ -128,6 +128,37 @@
         - linkname: DOI
           link: https://doi.org/10.1371/journal.pcbi.1006712
 
+- title: Selected Conference Presentations
+  type: time_table
+  contents:
+    - title: "ACTIVATION: A Digital Health Platform for Objective Remote Functional Recovery Monitoring and Surgical Outcome Evaluation in an Adult Spinal Deformity Population"
+      institution: 2027 COA/CORS/CORA Annual Meeting, Calgary, Alberta (abstract submitted)
+      year: 2027
+      description:
+        - Taryn E. Ludwig, Robert John Holash, Joseph K. Kendal, and Fred Nicholls
+    - title: "Using Smartphones for Longitudinal Assessments of Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: The ACTIVATION Pilot Study"
+      institution: 2027 COA/CORS/CORA Annual Meeting, Calgary, Alberta (abstract 2027COA841)
+      year: 2027
+      description:
+        - Alexander Iwasyk et al. (co-author Robert John Holash)
+    - title: "Integrated Patient-Reported Outcomes and Passive Mobility Monitoring Following Metastatic Bone Disease Surgery: A Prospective Study of Feasibility and Early Recovery Patterns"
+      institution: Musculoskeletal Tumor Society (MSTS) Annual Meeting, Miami, Florida
+      year: 2026
+      description:
+        - Alexander Iwasyk, Joseph K. Kendal, Michael J. Monument, Robert John Holash, Linda Watson, Alyssa Federico, and Josh Chan
+        - Podium presentation; 1st Place, Early Stage Investigator category
+    - title: Characterizing longitudinal trends in free-living patient mobility and patient-reported outcomes for surgically managed metastatic bone disease using a novel smartphone application for remote patient monitoring
+      institution: 31st Annual Congress of the European College of Sport Science (ECSS), Lausanne, Switzerland
+      year: 2026
+      description:
+        - Alexander Iwasyk, Joseph K. Kendal, Michael J. Monument, Robert John Holash, Linda Watson, Alyssa Federico, and Josh Chan
+        - Oral presentation
+    - title: Active properties of skinned muscle fibres from children with cerebral palsy
+      institution: European Muscle Conference, Florence, Italy
+      year: 2023
+      description:
+        - Venus Joumaa, Jason Howard, Gavin Thomas, et al., and Walter Herzog
+
 - title: Courses Taught
   type: time_table
   contents:
@@ -186,21 +217,28 @@
         - "Grant Value: $7,500"
     - title: Alberta Spine Foundation Research Grant
       institution: Alberta Spine Foundation
+      year: 2026
+      description:
+        - 'Project: "ECHO: Multi-site activity and patient-reported outcome capture in Canadian Spine Outcomes and Research Network (CSORN) patients", beginning with deformity, ERAS, minimally invasive surgery, and cervical spondylotic myelopathy populations'
+        - "Co-investigator with Drs. Fred Nicholls (PI) and Joe Kendal; Grant Value: $75,000"
+    - title: Alberta Spine Foundation Research Grant
+      institution: Alberta Spine Foundation
       year: 2025
       description:
         - 'Project: "ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations"'
-        - "Co-investigator with Drs. Joe Kendal and Fred Nicholls; Grant Value: $75,000"
+        - "Co-investigator with Drs. Fred Nicholls (PI) and Joe Kendal; Grant Value: $75,000"
     - title: SPARK Alberta Project
       institution: SPARK Alberta
       year: 2025
       description:
         - Activation Health technology advancement and commercialization project
         - Chief technical designer, programmer, and researcher
-    - title: Spark Grant - McCaig Institute
+    - title: SPARC Ignite / McCaig Institute Clinician-Scientist Collaboration Seed Grant
       institution: University of Calgary
       year: 2024
       description:
-        - 'Project: "ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations" (with Dr. Joe Kendal)'
+        - 'Project: "ACTIVATION: Activity Capture To Investigate Voluntary Activity in Oncology and Normal populations"'
+        - "Co-applicant and Lead Application Developer; Dr. Joe Kendal, Principal Applicant"
         - "Grant Value: $20,000"
         - "Co-developed the research program and technical framework for ACTIVATION Health"
     - title: Science of Teaching and Learning (SOTL) Grant
@@ -244,17 +282,17 @@
       institution: Faculty of Kinesiology
       year: 2025 - present
       description:
-        - 'MSc Alyssa Federico, Medical Science: "Evaluating the Patient-Reported Outcome Measure Information System (PROMIS) in Sarcoma Patients"'
+        - 'MSc Alyssa Federico, Medical Science: "Assessing surgical recovery in sarcoma using the Patient-Reported Outcome Measure Information System (PROMIS) and mobility metrics: a prospective cohort study"'
     - title: Recent Graduate Completions
       institution: Faculty of Kinesiology
       year: 2022 - 2026
       description:
-        - 'MSc Alex Iwasky, graduated March 2026: "ACTIVATION: MSK Oncology | Mobility and Patient Reported Outcomes (PRO)"'
+        - 'MSc Alex Iwasyk, Medical Science, defended May 13, 2026: "Characterizing Longitudinal Free-Living Mobility and Patient-Reported Outcomes in Surgical Metastatic Bone Disease Patients: A Prospective Pilot Study"'
         - 'PhD Jim Griffiths, graduated 2026: "Heart Rate Novel Methods of Detection"'
         - 'PhD Keenan McDougal, graduated July 29, 2025: "Alterations in fatigue, efficiency, and pedaling mechanics during incremental and constant-load high-intensity cycling"'
         - 'PhD Gabriele Marinari: "New approaches to characterize the V̇O₂ slow component and its physiological mechanisms"'
         - 'MSc Brynn Lindstrom: "Does critical power underestimate thresholds in experienced exercisers"'
-        - 'MSc Timi Ajayai: "Detrended fluctuation analysis of heart rate data during constant intensity exercise"'
+        - 'MSc Timi Ajayi: "Detrended fluctuation analysis of heart rate data during constant intensity exercise"'
         - 'MSc Marissa Doroshuk: "Novel Ovulation Research-Recruitment Methods for an App Study"'
         - 'MSc Alissa Kazakoff: "Novel Ovulation Research-Recruitment Methods for an App"'
         - 'MSc Mary Mackie: "The Step-Ramp-Step Protocol: Evaluating the Effects of a Smaller First Step Amplitude"'
@@ -286,7 +324,7 @@
       institution: University of Calgary
       year: 2020 - 2024
       description:
-        - '2024: Summer Internship - Latif Oerkhil: "Investigating active force and sarcomeric protein content in gracilis muscle of children with cerebral palsy"'
+        - '2024: Summer Internship - Latif Omerkhil: "Investigating active force and sarcomeric protein content in gracilis muscle of children with cerebral palsy"'
         - '2023-2024: Honours 590 - Conner Hass: "Palmar cooling and the effect on metabolic work production on exercise performance"'
         - '2023-2024: Honours 590 - Thomas Manktelow: "X-country skiing double poling efficiency"'
         - '2023: Summer Internship - Latif Omerkhil: "Investigating active force in muscle fibres from children with cerebral palsy"'
@@ -301,6 +339,21 @@
 - title: Student Awards and Recognition
   type: time_table
   contents:
+    - title: Musculoskeletal Tumor Society (MSTS) Annual Meeting
+      institution: Miami, Florida
+      year: 2026
+      description:
+        - '1st Place, Early Stage Investigator category - Podium Presentation: Alex Iwasyk - "Integrated Patient-Reported Outcomes and Passive Mobility Monitoring Following Metastatic Bone Disease Surgery: A Prospective Study of Feasibility and Early Recovery Patterns" (October 2026)'
+    - title: 31st Annual Congress of the European College of Sport Science (ECSS)
+      institution: Lausanne, Switzerland
+      year: 2026
+      description:
+        - 'Oral Presentation (selected): Alex Iwasyk - "Characterizing longitudinal trends in free-living patient mobility and patient-reported outcomes for surgically managed metastatic bone disease using a novel smartphone application for remote patient monitoring" (July 7-10, 2026)'
+    - title: Charbonneau Work in Progress
+      institution: Arnie Charbonneau Cancer Institute, University of Calgary
+      year: 2026
+      description:
+        - 'Alex Iwasyk - "Characterizing longitudinal trends in free-living patient mobility and patient-reported outcomes for surgically managed metastatic bone disease using a novel smartphone-application for remote patient monitoring" (March 9, 2026)'
     - title: McCaig and BURP Summer Student Symposia
       institution: University of Calgary
       year: 2026
@@ -312,6 +365,16 @@
       year: 2026
       description:
         - 'Andrew Filewich: "Multimedia-Experiential Learning in KNES 375: Developing Demonstration Videos and Interactive Learning Modules for Physiological Assessment Techniques"'
+    - title: Charbonneau 3-Minute Thesis
+      institution: Arnie Charbonneau Cancer Institute, University of Calgary
+      year: 2025
+      description:
+        - 'Alex Iwasyk - "Surgery, Smartphones, and Steps: A New Way to Track Recovery?" (May 25, 2025)'
+    - title: Leaders in Medicine Annual Symposium
+      institution: Cumming School of Medicine, University of Calgary
+      year: 2025
+      description:
+        - 'Poster Presentation: Alex Iwasyk - "Validation of a Novel Smartphone Application for the Evaluation of Patient-Reported Outcomes and Mobility Metrics in Surgical Metastatic Bone Disease Patients"'
     - title: Transdisciplinary Child & Maternal Health Trainee Research Day
       institution: University of Calgary
       year: 2025
@@ -427,7 +490,7 @@
       institution: Activation Health Corp.
       year: 2024 - present
       description:
-        - Co-developed and co-led the ACTIVATION research program with Dr. Joe Kenal
+        - Co-developed and co-led the ACTIVATION research program with Dr. Joe Kendal
         - Designed and developed the ACTIVATION Health mobile-health research platform
         - Built secure University of Calgary-hosted infrastructure for participant enrollment, informed consent, passive activity tracking, wearable-device integration, questionnaire delivery, and research-data management
         - Advanced research translation through Alberta SPARK Accelerator participation and co-founding Activation Health Corp.
