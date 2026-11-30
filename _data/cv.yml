@@ -607,7 +607,7 @@
       description:
         - App development and release
 
-- title: Certifications and Training
+- title: Training and Learning
   type: time_table
   contents:
     - title: European College of Sports Science Congress
@@ -615,6 +615,45 @@
       year: 2025
       description:
         - Professional development, July 1-4, 2025
+    - title: Faculty of Kinesiology Teaching and Learning Retreat
+      institution: Alt Hotel, Calgary
+      year: 2024
+    - title: Computer Programming and Data Visualization
+      institution: Kaggle.com (online)
+      year: 2022 - 2024
+    - title: Taylor Institute for Teaching and Learning Courses
+      institution: University of Calgary
+      year: 2019 - 2022
+      description:
+        - "2022: TI 0746-002 Developing Your Teaching Dossier for Tenure and/or Promotion"
+        - "2022: TI 0913-003 Creating a Flipped Lesson"
+        - "2022: TI 0765-004 Intentional D2L Course Shell Design"
+        - "2022: TI 0795-003 Online Student Assessment"
+        - "2022: TI 0783-001 Undergraduate Research and Experiential Learning: Focusing Strategies for Courses & Programs"
+        - "2022: Academic Integrity in Online Courses: Adapting during COVID (March 25)"
+        - "2020: Putting Your Course Online (March 23)"
+        - "2020: Developing and Delivering Online Courses"
+        - "2019: Teaching Days"
+    - title: LinkedIn Learning Courses
+      institution: Online
+      year: 2019 - 2022
+      description:
+        - "2022: Learning Git and GitHub; Web Scraping in Python; Using Python with Excel; Excel Advanced Formulas and Functions"
+        - "2021: Learning to Teach Online; Data Science Essentials with R; Creating Fun and Engaging Video Training: The Why"
+        - "2020: Increasing Engagement with eLearning Programs; eLearning Essentials: Visual Design; eLearning Essentials: Instructional Design"
+        - "2019: Data Science with Python"
+    - title: Laboratory Safety and Compliance Training
+      institution: University of Calgary (online)
+      year: 2007 - 2018
+      description:
+        - "2018: Spill Response Training; Bio-Safety Training; Occupational Health and Safety Orientation; Workplace Inspections Training"
+        - "2017: Chematix / Lab Manager"
+        - "2016: WHMIS 2015; Bio-Safety Program Training; Hazard Assessment Training"
+        - "2007: Animal Care and Handling"
+
+- title: Certifications
+  type: time_table
+  contents:
     - title: Range Safety Officer
       institution: Canmore Nordic Centre
       year: 2020
@@ -625,6 +664,14 @@
       year: 2016
       description:
         - International Federation of Skiing officials certification
+    - title: ADI Instruments System Management and Teaching Basics
+      institution: University of Saskatchewan
+      year: 2013
+      description:
+        - ADI system management and physiology instruction modules
+    - title: Management Training
+      institution: Franklin Covey Leadership
+      year: 2005
     - title: Microsoft Certified System Architect
       institution: University of Calgary Continuing Education
       year: 2004

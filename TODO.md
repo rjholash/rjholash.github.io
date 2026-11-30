@@ -79,4 +79,3 @@ This roadmap tracks the transition from the inherited academic-site template to 
 - [ ] Modernize deprecated Sass syntax
 - [ ] Run production build, accessibility checks, and link checks
 - [ ] Review a deploy preview before publishing the complete refresh
-

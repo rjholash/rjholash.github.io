@@ -37,7 +37,7 @@ At the Digital Athlete Lab, we study muscle function, exercise physiology, and d
       <div class="card-body">
         <h5 class="card-title">Alyssa Federico</h5>
         <h6 class="card-subtitle mb-2 text-muted">MSc Student, Dr. Joe Kendal's Lab</h6>
-        <p class="card-text">Passed her candidacy exam for her master's project, "Assessing surgical recovery in sarcoma using the Patient-Reported Outcome Measure Information System (PROMIS) and mobility metrics: a prospective cohort study."</p>
+        <p class="card-text">Passed her candidacy exam for her master's project, "Assessing surgical recovery in sarcoma using the Patient-Reported Outcome Measure Information System (PROMIS) and mobility metrics: a prospective cohort study." Co-author on the ACTIVATION team's 2026 ECSS and MSTS presentations.</p>
       </div>
     </div>
   </div>

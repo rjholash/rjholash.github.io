@@ -25,19 +25,19 @@ pagination:
     <p>Updates and perspectives on muscle physiology, digital health, student research, and learning through experience.</p>
   </header>
 
-  {% if site.display_categories.size > 0 %}
+{% if site.display_categories.size > 0 %}
     <nav class="stories-categories" aria-label="Story categories">
       {% for category in site.display_categories %}
         <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}">{{ category | replace: '-', ' ' | capitalize }}</a>
       {% endfor %}
     </nav>
-  {% endif %}
+{% endif %}
 
-  {% if page.pagination.enabled %}
+{% if page.pagination.enabled %}
     {% assign postlist = paginator.posts %}
-  {% else %}
+{% else %}
     {% assign postlist = site.posts %}
-  {% endif %}
+{% endif %}
 
   <section class="stories-list" aria-label="Recent stories">
     {% for post in postlist %}
@@ -71,5 +71,5 @@ pagination:
     {% endfor %}
   </section>
 
-  {% if page.pagination.enabled %}{% include pagination.liquid %}{% endif %}
+{% if page.pagination.enabled %}{% include pagination.liquid %}{% endif %}
 </main>
