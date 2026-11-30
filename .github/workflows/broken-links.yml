@@ -59,5 +59,6 @@ jobs:
             --exclude-path _pages/about_einstein.md
             --exclude-path _pages/blog.md
             --exclude-path _pages/repositories.md
+            --exclude 'file://.*/(projects|news|blog)/'
             --verbose --no-progress
             './**/*.md' './**/*.html'
