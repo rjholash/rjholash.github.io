@@ -2,7 +2,7 @@
 
 ## Research Program Narrative (2024–Present)
 
-In 2024, I co-developed and co-led the ACTIVATION (Activity Capture To Investigate Voluntary Activity in Oncology and Normal Populations) research program with Dr. Joe Kenal. The project was conceived to investigate how mobile-health and wearable technologies could be used to objectively monitor physical activity, recovery trajectories, and health outcomes in both clinical and healthy populations.
+In 2024, I co-developed and co-led the ACTIVATION (Activity Capture To Investigate Voluntary Activity in Oncology and Normal Populations) research program with Dr. Joe Kendal. The project was conceived to investigate how mobile-health and wearable technologies could be used to objectively monitor physical activity, recovery trajectories, and health outcomes in both clinical and healthy populations.
 
 Initial support was secured through a $20,000 McCaig Institute SPARK Grant. This funding established the foundation for a multidisciplinary collaboration linking kinesiology, orthopaedic surgery, oncology, rehabilitation medicine, and digital health research.
 
